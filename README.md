@@ -9,43 +9,43 @@
 ## 🔨 AI-generated summary of what I've been working on:
 
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/qmd-TAP">📁qmd-TAP</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/qmd-TAP">⭐qmd-TAP</a></strong></summary>
   <br/>
   > README summary unavailable. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Recent work recorded across 105 commits in the last 90 days.
-  </details>
-  
-  <details>
-  <summary><strong><a href="https://github.com/mcxraider/jarvis">🤖jarvis</a></strong></summary>
-  <br/>
-  > This repository contains Jarvis, a Telegram command center that uses Groq Whisper, TypeSafe Jev, and GPT-6 Luna to manage Todoist tasks, Google Calendar events, and everyday research. <br/>
-  ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Improve routing, thread memory, and image recall accuracy. Enhance Telegram interoperability for forwards and polls. Add concurrent mutation execution. Update default model to gpt-6-luna.
+  > Recent work recorded across 104 commits in the last 90 days.
   </details>
   
   <details>
   <summary><strong><a href="https://github.com/mcxraider/modernbert-tetris">🧩modernbert-tetris</a></strong></summary>
   <br/>
-  > This repository contains a fine-tuned ModernBERT encoder that plays Tetris by ranking candidate placements described in words, utilizing a dual-teacher distillation training pipeline and providing local Python inference tools alongside a Node.js game server for interactive play. <br/>
+  > This repository contains code for fine-tuning the ModernBERT-base model to play Tetris by evaluating legal placements through distillation from two teachers, including training scripts, a game engine for piece enumeration, and a Node server for playing against the AI in a browser-based interface. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Developed a fine-tuned ModernBERT scorer for Tetris, implementing ONNX serving, a Dellacherie-Thiery heuristic with lookahead, and parallel headless dataset generation. Added difficulty curriculum tooling and refactored configuration management.
+  > Development evolved initial ModernBERT fine-tuning into a mature Tetris AI using ONNX inference, Dellacherie heuristics with 2-ply lookahead, and comprehensive training data pipelines. Refactoring consolidated configuration management and enabled multi-model serving for diversified gameplay strategies.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/mcxraider">💻mcxraider</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/jarvis">🤖jarvis</a></strong></summary>
   <br/>
-  > This repository contains a tool that creates a custom GitHub profile README by summarizing recent commits, auto-generating emojis, and creating word clouds using GitHub Actions and Llama models. <br/>
+  > This repository contains Jarvis, a Telegram-based command center that transforms text, voice, and image inputs into actions for Todoist and Google Calendar using Groq Whisper, TypeSafe Jev routing, and GPT-6 Luna for natural language processing. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Updated the Llm module and applied automated documentation refreshes to maintain current project profile details in the repository.
+  > Implemented lazy image recall, concurrent mutation execution, and durable Telegram intake. Optimized prompts for conversation routing and date resolution, added web search integration, switched to gpt-6-luna, and refined audio transcription and Telegram progress reporting.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/modded-nanochat">⭐modded-nanochat</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/mcxraider">☠️mcxraider</a></strong></summary>
   <br/>
-  > This repository contains a research study, a LaTeX report, and experiment code that investigates the impact of grouped-query attention and partial RoPE on held-out quality, training speed, and inference memory for small-scale language models. <br/>
+  > This repository contains Coolprofiles, a tool that creates engaging GitHub profile READMEs by transforming recent repository data into whimsical summaries, incorporating auto-generated emojis, and generating word clouds to visually showcase a user's contributions. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > The project introduces a modified GPT suite with FLOP-based budgets, GQA ablations, and expanded experiments. Updates include fixed bibliographies, report finalization, refined gradient tolerances, and hardened pipeline infrastructure.
+  > Recent work recorded across 17 commits in the last 90 days.
+  </details>
+  
+  <details>
+  <summary><strong><a href="https://github.com/mcxraider/modded-nanochat">🚀modded-nanochat</a></strong></summary>
+  <br/>
+  > README summary unavailable. <br/>
+  ------------------------------------------------------------------------------------------------------------------------------ <br/>
+  > Developed a modified nanochat implementation with expanded GQA experiments, updated FLOP-based training budgets, and refined gradient tolerances. Finalized project documentation, standardizing bibliography entries and incorporating reproduction verification for the submitted report.
   </details>
   
 <br>
