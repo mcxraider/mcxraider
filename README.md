@@ -9,43 +9,43 @@
 ## 🔨 AI-generated summary of what I've been working on:
 
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/hermes-agent-TAP">🚀hermes-agent-TAP</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/hermes-agent-TAP">🔗hermes-agent-TAP</a></strong></summary>
   <br/>
-  > This repository contains Hermes Agent, a self-improving AI agent by Nous Research that features a built-in learning loop for creating and refining skills, along with a terminal interface, messaging gateway integrations, and six terminal backends for running on various infrastructure, including serverless platforms and VPS environments. <br/>
+  > This repository contains Hermes Agent, a self-improving AI agent built by Nous Research that features a closed learning loop, multi-platform messaging support, scheduled automations, and the ability to run on various infrastructure options including VPS and serverless environments. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Recent work recorded across 26044 commits in the last 90 days.
+  > Recent work recorded across 22246 commits in the last 90 days.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/qmd-TAP">🔑qmd-TAP</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/qmd-TAP">⚛️qmd-TAP</a></strong></summary>
   <br/>
   > README summary unavailable. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Recent work recorded across 103 commits in the last 90 days.
+  > Recent work recorded across 80 commits in the last 90 days.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/llms-from-scratch">🧠llms-from-scratch</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/modernbert-tetris">🧩modernbert-tetris</a></strong></summary>
   <br/>
-  > This repository contains scaffolding for large language models built from scratch, organizing placeholders for components, architectures, training, inference, compression, kernels, evaluation, and interpretability frameworks within a structured directory layout. <br/>
+  > This repository contains a fine-tuned ModernBERT encoder with a custom scoring head that ranks Tetris placements using textual descriptions of board states, trained via distillation from heuristic and Jev teachers to maximize game performance. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Established the foundational directory structure for LLM architecture implementations, organizing components into state-space, multimodal, expert, and encoder-decoder model categories along with essential project utility folders.
+  > The project implements a fine-tuned ModernBERT Tetris agent, replacing simple heuristics with a complex Dellacherie-Thiery evaluator. It includes ONNX serving infrastructure, parallel dataset generation tooling, and extensive Git LFS tracking for training data and model artifacts.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/modernbert-tetris">🎮modernbert-tetris</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/llms-from-scratch">🤖llms-from-scratch</a></strong></summary>
   <br/>
-  > This repository contains a ModernBERT encoder fine-tuned to select optimal Tetris placements by scoring textual descriptions of board states and candidate moves through a custom head, using a distillation approach with two teacher models for training. <br/>
+  > This repository is a scaffolding project for large language models, providing a comprehensive directory structure and placeholder templates for components, architectures, training, inference, compression, kernels, evaluation, and interpretability, with every file currently remaining an empty placeholder. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > The repository integrates ModernBERT fine-tuning with a Dellacherie-Thiery heuristic for Tetris, including ONNX serving pipelines, automated dataset generation, and difficulty curriculum tooling for training and evaluation.
+  > The repository structure was expanded to include implementations of diverse LLM architectures like transformers, Mamba, and multimodal models, alongside comprehensive directories for training, inference, evaluation, and supporting tools.
   </details>
   
   <details>
-  <summary><strong><a href="https://github.com/mcxraider/jarvis">🤖jarvis</a></strong></summary>
+  <summary><strong><a href="https://github.com/mcxraider/data.gov-agent">🤖data.gov-agent</a></strong></summary>
   <br/>
-  > This repository contains Jarvis, a Telegram bot that acts as a natural language command center for tasks, calendars, and research, powered by Groq Whisper and GPT-6 Luna to manage integrations through conversational interfaces. <br/>
+  > README summary unavailable. <br/>
   ------------------------------------------------------------------------------------------------------------------------------ <br/>
-  > Enhanced multimodal assistant with TypeSafe domain routing, lazy image recall, durable thread memory, and concurrent mutation execution for reduced latency.
+  > Added XLSX and GeoJSON data ingestion, live Hermes transport, and automated evaluation pipelines. Optimized vector indexing and enhanced the web interface with improved mobile layouts, source tracking, and detailed trace views.
   </details>
   
 <br>
